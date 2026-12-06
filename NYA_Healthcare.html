@@ -5390,16 +5390,10 @@ document.querySelectorAll('.arcs-cost-chart').forEach(initArcsChart);
 
   function uclaMeasureImage(){
     if(!uclaViewport||!uclaWorld||!uclaImage||!uclaShell)return;
+    var shellWidth=uclaShell.clientWidth;
+    if(!shellWidth)return;
     var nw=uclaImage.naturalWidth||2048,nh=uclaImage.naturalHeight||1536;
     var imageRatio=nw/nh;
-    /* Fit one screen: the frame is never taller than the viewport below the fixed nav (width follows the ratio). */
-    var avail=uclaShell.parentElement.clientWidth;
-    if(!avail)return;
-    var navH=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--range-nav-h'))||0;
-    var maxH=Math.max(320,(window.innerHeight||document.documentElement.clientHeight)-navH);
-    var shellWidth=Math.min(avail,maxH*imageRatio);
-    uclaShell.style.width=shellWidth.toFixed(1)+'px';
-    uclaShell.style.marginInline='auto';
     /* The frame follows the JPG's exact natural ratio, so scale 1 always shows the complete image. */
     uclaBase.w=shellWidth;
     uclaBase.h=shellWidth/imageRatio;
