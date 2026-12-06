@@ -1141,7 +1141,7 @@ body.ucsf-bg-ready .hero .ucsf-bg-media { opacity: 1; }
 .ucla-metric{background:rgba(255,255,255,.72);padding:1.5rem 1.6rem;min-height:130px}
 .ucla-metric strong{display:block;font-family:var(--display);font-size:clamp(2.8rem,5vw,5rem);font-weight:300;line-height:.9;color:var(--green-on-light);letter-spacing:-.04em}
 .ucla-metric span{display:block;margin-top:.7rem;font-size:10px;line-height:1.5;letter-spacing:.15em;text-transform:uppercase;color:#5c6871}
-.ucla-campus{display:grid;grid-template-columns:minmax(0,1fr);gap:1px;align-items:start;background:#07111a;border-top:1px solid rgba(12,25,38,.14);border-bottom:1px solid rgba(12,25,38,.14);box-shadow:0 28px 70px rgba(34,49,60,.10)}
+.ucla-campus{display:grid;grid-template-columns:minmax(0,1.72fr) minmax(320px,.58fr);gap:1px;align-items:start;background:#07111a;border-top:1px solid rgba(12,25,38,.14);border-bottom:1px solid rgba(12,25,38,.14);box-shadow:0 28px 70px rgba(34,49,60,.10)}
 .ucla-map{position:relative;background:#07111a;min-height:0;display:block;padding:0;overflow:hidden;align-self:start}
 .ucla-detail{background:#101820;color:#fff;padding:clamp(1.6rem,2.2vw,2.5rem);display:flex;flex-direction:column;min-height:100%;border-left:1px solid rgba(255,255,255,.08)}
 .ucla-detail h3{font-family:var(--display);font-size:clamp(2.25rem,3.35vw,3.65rem);font-weight:300;line-height:1.01;margin-bottom:.85rem}
@@ -1149,7 +1149,7 @@ body.ucsf-bg-ready .hero .ucsf-bg-media { opacity: 1; }
 .ucla-tabs{display:flex;gap:.35rem;flex-wrap:wrap;margin:1.35rem 0 1rem}
 .ucla-tab{appearance:none;border:1px solid rgba(255,255,255,.16);background:transparent;color:rgba(255,255,255,.62);padding:.48rem .62rem;font-size:8px;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;transition:.25s var(--ease)}
 .ucla-tab:hover,.ucla-tab.active{border-color:var(--cyan);color:#071018;background:var(--cyan)}
-.ucla-panel{display:none;padding-top:.85rem;border-top:1px solid rgba(255,255,255,.12)}
+.ucla-panel{display:block;margin-top:.85rem;padding-top:.85rem;border-top:1px solid rgba(255,255,255,.12)}
 .ucla-panel.active{display:block}
 .ucla-panel h4{font-family:var(--display);font-size:1.65rem;font-weight:300;line-height:1.03;margin-bottom:.6rem;color:#fff}
 .ucla-panel p{font-size:.78rem;line-height:1.55;color:rgba(255,255,255,.65);margin-bottom:.75rem}
@@ -2430,6 +2430,37 @@ html:has(#project-modal.open) .nya-morph-layer{display:none}</style>
           </div>
         </div>
       </div>
+      <div class="ucla-detail">
+        <div class="eyebrow">Institutional Knowledge</div>
+        <h3>A relationship measured across the campus, not one building.</h3>
+        <p>Explore representative UCLA experience by program type. The value is the breadth: NYA has worked within many different parts of the campus and understands how university, research, medical, housing, and public-facing facilities create different structural and delivery demands.</p>
+        <div class="ucla-panel active" id="ucla-health" role="tabpanel">
+          <h4>Deep experience across UCLA Health Sciences.</h4>
+          <p>Representative School of Medicine / Health Sciences experience across the UCLA campus:</p>
+          <ul class="ucla-project-list">
+            <li>David Geffen School of Medicine</li><li>Reed Bridge</li><li>Jules Stein Eye Institute</li><li>Marion Davies Children's Center</li><li>Neuropsychiatric Institute</li><li>Biomedical Library</li><li>Life Sciences Building</li><li>Cyclotron Building</li><li>Outpatient Parenteral Antimicrobial Therapy Building</li>
+          </ul>
+        </div>
+        <div class="ucla-panel" id="ucla-research" role="tabpanel">
+          <h4>Research facilities with demanding technical programs.</h4>
+          <ul class="ucla-project-list"><li>California NanoSystems Institute · 189,000 SF · $103M</li><li>Life Sciences Building</li><li>Cyclotron Building</li><li>Biomedical Library</li></ul>
+        </div>
+        <div class="ucla-panel" id="ucla-academic" role="tabpanel">
+          <h4>Academic buildings across the campus.</h4>
+          <ul class="ucla-project-list"><li>Marion Anderson Hall · 62,000 SF · $62M</li><li>Powell Library</li><li>David Geffen School of Medicine</li></ul>
+        </div>
+        <div class="ucla-panel" id="ucla-housing" role="tabpanel">
+          <h4>High-density housing and campus growth.</h4>
+          <ul class="ucla-project-list"><li>Olympic &amp; Centennial Residence Halls · 346,000 SF · $223M</li><li>901 Levering Student Housing · 310,000 SF · $361M</li></ul>
+        </div>
+        <div class="ucla-panel" id="ucla-athletics" role="tabpanel">
+          <h4>Public-facing, high-occupancy facilities.</h4>
+          <ul class="ucla-project-list"><li>Pauley Pavilion · 240,000 SF · $136M</li></ul>
+        </div>
+        <div class="ucla-panel" id="ucla-infra" role="tabpanel">
+          <h4>Campus infrastructure knowledge compounds over time.</h4>
+          <p>NYA's UCLA experience extends beyond individual buildings into infrastructure and campus conditions, giving new projects the benefit of institutional context rather than a cold start.</p>
+        </div>
     </div>
 
   </div>
